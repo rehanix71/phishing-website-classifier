@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environments and secrets
+.env
+.venv/
+venv/
+
+# macOS
+.DS_Store
+
+# Data files (the notebook downloads the dataset from UCI)
+data/
+*.csv
+*.tsv
+*.arff
+*.xls
+*.xlsx
+*.parquet
+*.zip
